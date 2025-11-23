@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Алексей Степанов",
+    "specialization": "Силовые тренировки",
+    "experience": 7,
+    "image": "/assets/images/trainers/alexgym.png"
+  },
+  {
+    "id": 2,
+    "name": "Марина Иванова",
+    "specialization": "Йога и пилатес",
+    "experience": 5,
+    "image": "/assets/images/trainers/fox.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Рустам Гусейнов",
+    "specialization": "HIIT / Кардио",
+    "experience": 4,
+    "image": "/assets/images/trainers/siin.jpg"
+  }
+]
